@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-30.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25798715.svg)](https://doi.org/10.5281/zenodo.25798715)
 
 For the 1D PT-symmetric Robin Schrodinger operator $-u'' + V(x)u = \lambda u$ on $[-1, 1]$ with $u'(\pm 1) = i\gamma u(\pm 1)$ ($\gamma \in \mathbb{R}$) and any continuous nonconstant even convex real potential $V$, we prove that every eigenvalue is strictly real and algebraically simple for all $\gamma \in \mathbb{R}$, strictly interlacing the Dirichlet spectrum $\lambda_1(\gamma) < D_1 < \lambda_2(\gamma) < D_2 < \cdots$, and strictly increasing in $\gamma^2$, including at resonant zero-Fourier-coefficient modes such as $V(x) = |x|$ at even $n$. Conversely, any continuous nonconstant even concave perturbation $V = \epsilon W$ breaks PT symmetry immediately at $\gamma = \pi/2$ for sufficiently small $\epsilon > 0$ with leading imaginary splitting $|\mathrm{Im}\,\lambda| \sim \frac{\pi}{2}\sqrt{2\epsilon \int_0^1 W(x)\cos(\pi x)\,dx}$.
 

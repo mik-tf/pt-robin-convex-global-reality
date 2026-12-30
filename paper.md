@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 34B24, 47B99, 81Q12 (secondary).
 
-*Version 1.0, 2026-12-30. Preprint. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25798715](https://doi.org/10.5281/zenodo.25798715). Preprint. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -389,7 +389,7 @@ We have proved that for every continuous, nonconstant, even, convex real potenti
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/pt-robin-convex-global-reality; the archived DOI is added in version 1.0.1. Directory lean contains the standalone zero-sorry Lean 4.36.0 library PtRobinConvex together with AxiomsCheck.lean (kernel output archived in results/lean_check.txt) and the compact statement-audit stub file Challenge.lean. Directory code contains the SymPy, boundary-scan, 50-digit mpmath (three potentials), and binary64 DOP853 (six potentials for energy/lobe checks and three for interlacing) verification suite (verify_pt_robin.py, verified under Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, SymPy 1.14.0, and mpmath 1.3.0) together with the zero-direct-libm C99 interval certifier (iv_pt_robin.h, cert_pt_robin.c, and replay_c99.py), whose receipts are archived in results/sympy_exact.txt, results/boundary_scan.txt, results/mpmath_crosscheck.txt, and results/c99_cert_O2.txt. Directory figures contains make_figures.py, and executing bash verify.sh replays the checks and verifies results/SHA256SUMS.
+The code and data are archived at https://github.com/mik-tf/pt-robin-convex-global-reality (DOI: 10.5281/zenodo.25798715). Directory lean contains the standalone zero-sorry Lean 4.36.0 library PtRobinConvex together with AxiomsCheck.lean (kernel output archived in results/lean_check.txt) and the compact statement-audit stub file Challenge.lean. Directory code contains the SymPy, boundary-scan, 50-digit mpmath (three potentials), and binary64 DOP853 (six potentials for energy/lobe checks and three for interlacing) verification suite (verify_pt_robin.py, verified under Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, SymPy 1.14.0, and mpmath 1.3.0) together with the zero-direct-libm C99 interval certifier (iv_pt_robin.h, cert_pt_robin.c, and replay_c99.py), whose receipts are archived in results/sympy_exact.txt, results/boundary_scan.txt, results/mpmath_crosscheck.txt, and results/c99_cert_O2.txt. Directory figures contains make_figures.py, and executing bash verify.sh replays the checks and verifies results/SHA256SUMS.
 
 # Acknowledgements {#sec.ack .unnumbered}
 
