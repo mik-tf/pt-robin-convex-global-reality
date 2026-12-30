@@ -1,0 +1,9 @@
+✔ [6/10] Built PtRobinConvex.Transfer (731ms)
+✔ [8/10] Built PtRobinConvex (220ms)
+Build completed successfully (10 jobs).
+'PtRobinConvex.reflected_wronskian_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PtRobinConvex.reflected_lobe_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PtRobinConvex.reflected_energy_no_first_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PtRobinConvex.dirichlet_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PtRobinConvex.pt_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker_exit=0

@@ -1,0 +1,23 @@
+W12-B6 Zero-Direct-Libm C99 Parity & ELF Audit Receipt
+Source: code/cert_pt_robin.c + code/iv_pt_robin.h
+--- Build environment A (GCC 15.2.0 + Clang 21.1.8) ---
+gcc -std=c99 -Wall -Wextra -Werror -fno-fast-math -ffp-contract=off -frounding-math -mno-fma -mno-80387 -fno-builtin -fno-math-errno -O0 -o results/.cert_pt_robin_O0 code/cert_pt_robin.c
+gcc -std=c99 -Wall -Wextra -Werror -fno-fast-math -ffp-contract=off -frounding-math -mno-fma -mno-80387 -fno-builtin -fno-math-errno -O2 -o results/.cert_pt_robin_O2 code/cert_pt_robin.c
+gcc -std=c99 -Wall -Wextra -Werror -fno-fast-math -ffp-contract=off -frounding-math -mno-fma -mno-80387 -fno-builtin -fno-math-errno -O1 -fsanitize=undefined,address -fno-sanitize-recover=all -o results/.cert_pt_robin_san code/cert_pt_robin.c
+results/.cert_pt_robin_O0: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0
+results/.cert_pt_robin_O2: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0
+results/.cert_pt_robin_san: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=1
+c91ceb02f702f0cdfc16834bfd338321975ddc9da647fcb1c2dc8f6f6512caca  results/c99_cert_O2.txt
+PARITY -O0 == -O2 == UBSan+ASan: BYTE-IDENTICAL PASS
+rm -f results/.cert_pt_robin_O0 results/.cert_pt_robin_O2 results/.cert_pt_robin_san results/.spot_O0.txt results/.spot_san.txt
+Clang 21.1.8 -O2 == GCC 15.2.0 -O0 == -O2: PASS
+--- Build environment B (GCC 13.3.0) ---
+gcc -std=c99 -Wall -Wextra -Werror -fno-fast-math -ffp-contract=off -frounding-math -mno-fma -mno-80387 -fno-builtin -fno-math-errno -O0 -o results/.cert_pt_robin_O0 code/cert_pt_robin.c
+gcc -std=c99 -Wall -Wextra -Werror -fno-fast-math -ffp-contract=off -frounding-math -mno-fma -mno-80387 -fno-builtin -fno-math-errno -O2 -o results/.cert_pt_robin_O2 code/cert_pt_robin.c
+gcc -std=c99 -Wall -Wextra -Werror -fno-fast-math -ffp-contract=off -frounding-math -mno-fma -mno-80387 -fno-builtin -fno-math-errno -O1 -fsanitize=undefined,address -fno-sanitize-recover=all -o results/.cert_pt_robin_san code/cert_pt_robin.c
+results/.cert_pt_robin_O0: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0
+results/.cert_pt_robin_O2: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0
+results/.cert_pt_robin_san: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=1
+c91ceb02f702f0cdfc16834bfd338321975ddc9da647fcb1c2dc8f6f6512caca  results/c99_cert_O2.txt
+PARITY -O0 == -O2 == UBSan+ASan: BYTE-IDENTICAL PASS
+rm -f results/.cert_pt_robin_O0 results/.cert_pt_robin_O2 results/.cert_pt_robin_san results/.spot_O0.txt results/.spot_san.txt

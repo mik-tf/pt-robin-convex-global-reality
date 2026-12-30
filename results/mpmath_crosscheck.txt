@@ -1,0 +1,66 @@
+=== SYMPY EXACT IDENTITIES S1-S5 (PT-ROBIN CONVEX) ===
+S1 [Wronskian invariance (v u' - u v')' = 0]: PASS (residual 0)
+S2 [Product ODE E' = q' z and z'' + 4 q z = 2 E]: PASS (residual 0)
+S3 [Reflected Wronskian (p'm - pm')' = 2 eL m + 2 eR p + 4 (qR - qL) pm]: PASS (residual 0)
+S4 [Transfer matrix T = J M1^{-1} J M1, det T = 1, F = 2vv' + gamma^2 (2uu')]: PASS (residual 0)
+S5 [Free-resonance -d sin(2r)/r & O(eps) kernel 2 cos(2k(1-s))]: PASS (residual 0)
+SYMPY_EXACT: ALL 5 IDENTITIES PASS
+=== HYPOTHESIS BOUNDARY SCAN (W12-B6) ===
+Boundary 1 [Constant V=0 at k=pi/2]: max|E|<1e-12, |F|<1e-12, F_lam=-1.23e-09, F_ll=0.8106, FD_pair_gap=0.0001 (Jordan collision confirmed)
+Boundary 2 [Concave W=eps*(1-x^2), eps=0.001, gamma=pi/2]: Im(lam)=0.031624 vs sqrt(eps)=0.031623 (rel_err=4.54e-05, PT-broken)
+Boundary 2 [Concave W=eps*(1-x^2), eps=0.010, gamma=pi/2]: Im(lam)=0.100010 vs sqrt(eps)=0.100000 (rel_err=1.03e-04, PT-broken)
+Boundary 2 [Concave W=eps*(1-x^2), eps=0.050, gamma=pi/2]: Im(lam)=0.223685 vs sqrt(eps)=0.223607 (rel_err=3.52e-04, PT-broken)
+Boundary 3 [Nonconvex barrier V=30(1-x^2), lam=35]: min E(t) = -0.8304 < 0 (convexity essential for Lemma E>0)
+Boundary 4 [Corner V=|x| zero-Fourier mode n=2, D_2=10.368507]: B=+1.29e-12, C=+7.507456e-03 > 0 (collision avoided)
+Boundary 4 [Corner V=|x| zero-Fourier mode n=4, D_4=39.978745]: B=+1.50e-12, C=+4.782405e-04 > 0 (collision avoided)
+Boundary 4 [Corner V=|x| zero-Fourier mode n=6, D_6=89.326635]: B=+1.54e-12, C=+9.479089e-05 > 0 (collision avoided)
+Boundary 5 [Flat-core hinge V=200(|x|-0.7)_+, lam=15]: min E(t) = 2.5009e-03 > 0 (strict positivity holds)
+BOUNDARY_SCAN: PASS
+=== 50-DIGIT MPMATH + DOP853 FULL VERIFICATION (W12-B6) ===
+  [mpmath-50] x^2              lam=15: |W-1|=2.851e-49, minE=0.002388738 > 0
+  [mpmath-50] |x|              lam=15: |W-1|=3.421e-49, minE=0.0012354691 > 0
+  [mpmath-50] 20*(|x|-0.5)_+   lam=15: |W-1|=3.421e-48, minE=0.024889782 > 0
+  [mpmath-50] V(x) = |x| Dirichlet spectrum & zero-Fourier modes:
+    D_1 = 2.76268225427527665 (even_mode): |B|=6.33e-57, C=-0.3976665611
+    D_2 = 10.3685071618363371 (odd_mode): |B|=2.76e-57, C=0.007507455616
+    D_3 = 22.6851141030702852 (even_mode): |B|=4.91e-57, C=-0.04460309519
+    D_4 = 39.9787447898833543 (odd_mode): |B|=3.9e-58, C=0.0004782405754
+    D_5 = 62.1772738039480369 (even_mode): |B|=8.48e-58, C=-0.01614950045
+    D_6 = 89.3266345424787461 (odd_mode): |B|=6.16e-58, C=9.479102469e-5
+  [DOP853] Reflected lobe comparison across 6 potentials x 3 energies:
+    x^2              lam=   2: |W-1|<1e-12, minE=9.9993e-09, no_neg_lobe
+    x^2              lam=  15: |W-1|<1e-12, minE=9.9993e-09, L-=0.4048<L+=0.4165, min(p-m)=+1.12e-09, min(E+-E-)>-1e-12
+    x^2              lam=  60: |W-1|<1e-12, minE=9.9993e-09, L-=0.2035<L+=0.2043, min(p-m)=+3.04e-10, min(E+-E-)>-1e-12
+    20*x^4           lam=   2: |W-1|<1e-12, minE=3.9992e-07, no_neg_lobe
+    20*x^4           lam=  15: |W-1|<1e-12, minE=3.9992e-07, L-=0.2421<L+=0.6526, min(p-m)=+5.71e-08, min(E+-E-)>-1e-12
+    20*x^4           lam=  60: |W-1|<1e-12, minE=3.9992e-07, L-=0.2005<L+=0.2347, min(p-m)=+1.26e-08, min(E+-E-)>-1e-12
+    10*cosh(2x)      lam=   2: |W-1|<1e-12, minE=3.6264e-07, no_neg_lobe
+    10*cosh(2x)      lam=  15: |W-1|<1e-12, minE=3.6264e-07, no_neg_lobe
+    10*cosh(2x)      lam=  60: |W-1|<1e-12, minE=3.6264e-07, L-=0.2226<L+=0.2966, min(p-m)=+1.96e-08, min(E+-E-)>-1e-12
+    |x|              lam=   2: |W-1|<1e-12, minE=5.0000e-09, no_neg_lobe
+    |x|              lam=  15: |W-1|<1e-12, minE=5.0000e-09, L-=0.4095<L+=0.4180, min(p-m)=+7.09e-10, min(E+-E-)>-1e-12
+    |x|              lam=  60: |W-1|<1e-12, minE=5.0000e-09, L-=0.2039<L+=0.2044, min(p-m)=+1.69e-10, min(E+-E-)>-1e-12
+    20*(|x|-0.5)_+   lam=   2: |W-1|<1e-12, minE=1.0000e-07, no_neg_lobe
+    20*(|x|-0.5)_+   lam=  15: |W-1|<1e-12, minE=1.0000e-07, L-=0.3242<L+=0.5447, min(p-m)=+2.52e-08, min(E+-E-)>-1e-12
+    20*(|x|-0.5)_+   lam=  60: |W-1|<1e-12, minE=1.0000e-07, L-=0.2071<L+=0.2193, min(p-m)=+3.92e-09, min(E+-E-)>-1e-12
+    200*(|x|-0.7)_+  lam=   2: |W-1|<1e-12, minE=1.0000e-06, no_neg_lobe
+    200*(|x|-0.7)_+  lam=  15: |W-1|<1e-12, minE=1.0000e-06, L-=0.0541<L+=0.8330, min(p-m)=+3.64e-07, min(E+-E-)>-1e-12
+    200*(|x|-0.7)_+  lam=  60: |W-1|<1e-12, minE=1.0000e-06, L-=0.1249<L+=0.3397, min(p-m)=+1.07e-07, min(E+-E-)>-1e-12
+  [DOP853] Strict interlacing & gamma^2-monotonicity:
+    x^2              gamma=0.0000: roots=[0.324942, 3.0, 10.260067, 22.564514, 39.825333, 62.026975]
+    x^2              gamma=1.5708: roots=[1.879036, 3.865807, 10.298263, 22.57054, 39.827091, 62.027669]
+    x^2              gamma=3.1416: roots=[2.481617, 9.415563, 11.502787, 22.603645, 39.834158, 62.03015]
+    x^2              gamma=5.0000: roots=[2.556627, 10.086813, 22.245603, 26.192147, 39.871924, 62.038389]
+    |x|              gamma=0.0000: roots=[0.491673, 3.167932, 10.376201, 22.730178, 39.979226, 62.193487]
+    |x|              gamma=1.5708: roots=[2.055068, 4.062427, 10.378939, 22.735932, 39.979259, 62.194168]
+    |x|              gamma=3.1416: roots=[2.648805, 10.250013, 10.96482, 22.767385, 39.979389, 62.196603]
+    |x|              gamma=5.0000: roots=[2.722811, 10.363884, 22.411363, 26.252232, 39.980087, 62.204676]
+    20*(|x|-0.5)_+   gamma=0.0000: roots=[1.773098, 6.478742, 13.854153, 25.298087, 42.116466, 64.314977]
+    20*(|x|-0.5)_+   gamma=1.5708: roots=[2.100554, 7.572877, 14.71503, 25.453055, 42.126344, 64.322818]
+    20*(|x|-0.5)_+   gamma=3.1416: roots=[2.489879, 9.56379, 18.653195, 26.425011, 42.168873, 64.35145]
+    20*(|x|-0.5)_+   gamma=5.0000: roots=[2.693893, 10.578725, 23.274194, 35.172298, 42.501576, 64.453259]
+  [mpmath-50] Concave PT-breaking W = eps*(1 - x^2) at gamma = pi/2:
+    eps=0.001: lam=2.467987728 + 0.03162297407i (sqrt(eps)=0.0316227766, rel_err=6.24e-6)
+    eps=0.01: lam=2.473266628 + 0.100006241i (sqrt(eps)=0.1, rel_err=6.24e-5)
+    eps=0.05: lam=2.496712036 + 0.2236763972i (sqrt(eps)=0.2236067977, rel_err=0.000311)
+MPMATH_CROSSCHECK: ALL VERIFICATIONS PASS

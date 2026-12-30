@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this paper or its verification artifacts, please cite using these metadata."
+title: "Strict Dirichlet Interlacing and Global Real Simplicity for 1D PT-Symmetric Robin Boxes with Even Convex Potentials"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: "2026-12-30"
+version: "1.0"
+repository-code: "https://github.com/mik-tf/pt-robin-convex-global-reality"
+license: CC-BY-4.0
+url: "https://github.com/mik-tf/pt-robin-convex-global-reality"
+keywords:
+  - PT symmetry
+  - Robin boundary conditions
+  - convex potential
+  - Dirichlet interlacing
+  - Sturm-Liouville theory
+  - Lean 4

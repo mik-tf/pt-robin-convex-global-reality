@@ -1,0 +1,11 @@
+*.pdf
+!figures/*.pdf
+!intro/figures/*.pdf
+!pt-robin-convex-global-reality.pdf
+!intro/intro.pdf
+__pycache__/
+*.pyc
+lean/.lake/
+code/build_replay/
+results/.cert_*
+results/.spot_*

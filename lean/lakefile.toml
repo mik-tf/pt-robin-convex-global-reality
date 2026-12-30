@@ -1,0 +1,5 @@
+name = "PtRobinConvex"
+defaultTargets = ["PtRobinConvex"]
+
+[[lean_lib]]
+name = "PtRobinConvex"

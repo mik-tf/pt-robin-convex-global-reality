@@ -1,0 +1,11 @@
+=== HYPOTHESIS BOUNDARY SCAN (W12-B6) ===
+Boundary 1 [Constant V=0 at k=pi/2]: max|E|<1e-12, |F|<1e-12, F_lam=-1.23e-09, F_ll=0.8106, FD_pair_gap=0.0001 (Jordan collision confirmed)
+Boundary 2 [Concave W=eps*(1-x^2), eps=0.001, gamma=pi/2]: Im(lam)=0.031624 vs sqrt(eps)=0.031623 (rel_err=4.54e-05, PT-broken)
+Boundary 2 [Concave W=eps*(1-x^2), eps=0.010, gamma=pi/2]: Im(lam)=0.100010 vs sqrt(eps)=0.100000 (rel_err=1.03e-04, PT-broken)
+Boundary 2 [Concave W=eps*(1-x^2), eps=0.050, gamma=pi/2]: Im(lam)=0.223685 vs sqrt(eps)=0.223607 (rel_err=3.52e-04, PT-broken)
+Boundary 3 [Nonconvex barrier V=30(1-x^2), lam=35]: min E(t) = -0.8304 < 0 (convexity essential for Lemma E>0)
+Boundary 4 [Corner V=|x| zero-Fourier mode n=2, D_2=10.368507]: B=+1.29e-12, C=+7.507456e-03 > 0 (collision avoided)
+Boundary 4 [Corner V=|x| zero-Fourier mode n=4, D_4=39.978745]: B=+1.50e-12, C=+4.782405e-04 > 0 (collision avoided)
+Boundary 4 [Corner V=|x| zero-Fourier mode n=6, D_6=89.326635]: B=+1.54e-12, C=+9.479089e-05 > 0 (collision avoided)
+Boundary 5 [Flat-core hinge V=200(|x|-0.7)_+, lam=15]: min E(t) = 2.5009e-03 > 0 (strict positivity holds)
+BOUNDARY_SCAN: PASS

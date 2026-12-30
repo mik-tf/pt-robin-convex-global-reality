@@ -1,0 +1,7 @@
+=== SYMPY EXACT IDENTITIES S1-S5 (PT-ROBIN CONVEX) ===
+S1 [Wronskian invariance (v u' - u v')' = 0]: PASS (residual 0)
+S2 [Product ODE E' = q' z and z'' + 4 q z = 2 E]: PASS (residual 0)
+S3 [Reflected Wronskian (p'm - pm')' = 2 eL m + 2 eR p + 4 (qR - qL) pm]: PASS (residual 0)
+S4 [Transfer matrix T = J M1^{-1} J M1, det T = 1, F = 2vv' + gamma^2 (2uu')]: PASS (residual 0)
+S5 [Free-resonance -d sin(2r)/r & O(eps) kernel 2 cos(2k(1-s))]: PASS (residual 0)
+SYMPY_EXACT: ALL 5 IDENTITIES PASS

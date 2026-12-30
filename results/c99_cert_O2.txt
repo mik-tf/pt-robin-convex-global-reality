@@ -1,0 +1,22 @@
+W12-B6 Zero-Libm C99 Interval Certifier (MXCSR RC=+inf, deg=16, steps=32)
+Potential V(x) = x^2:
+  [E_steps>0 @ lam=15] W_hex [0x1.fffffffffcd09p-1, 0x1.000000000197cp+0] (approx [0.999999999999, 1.000000000001]), E_min_steps_lo_hex 0x1.f30f38bb764p-11 (approx 9.518804e-04)
+  D_1 hex [0x1.4c67dd11bdp+1, 0x1.4c67dd11cp+1] (approx [2.5969196641, 2.5969196641]) | C hex [-0x1.97fc9bf6315b4p-2, -0x1.97fc9bf54d3c1p-2] (approx [-3.984246e-01, -3.984246e-01]) | (-1)^n C > 0: PASS
+  D_2 hex [0x1.44d655f2e4p+3, 0x1.44d655f2e54p+3] (approx [10.1511640305, 10.1511640305]) | C hex [0x1.b2f7792f4a679p-4, 0x1.b2f779802776ep-4] (approx [1.061930e-01, 1.061930e-01]) | (-1)^n C > 0: PASS
+  D_3 hex [0x1.68484d0154p+4, 0x1.68484d016p+4] (approx [22.5176515629, 22.5176515630]) | C hex [-0x1.7ac2599666a94p-5, -0x1.7ac204539b539p-5] (approx [-4.623525e-02, -4.623509e-02]) | (-1)^n C > 0: PASS
+  D_4 hex [0x1.3e6528288p+5, 0x1.3e652828fp+5] (approx [39.7993930019, 39.7993930052]) | C hex [0x1.a4f5b8053ab93p-6, 0x1.a647f0b2ed871p-6] (approx [2.569335e-02, 2.577399e-02]) | (-1)^n C > 0: PASS
+  gamma=0.0: lam1 hex [0x1.4cbd7dbaa3039p-2, 0x1.4cbd7dbabfca1p-2] (approx 0.32494160), lam2 hex [0x1.7ffffffffecefp+1, 0x1.800000000295ep+1] (approx 3.00000000), lam3 hex [0x1.48527859e2e63p+3, 0x1.48527859e471ep+3] (approx 10.26006715), lam4 hex [0x1.69083fb4563bp+4, 0x1.69083fb45a8dp+4] (approx 22.56451388)
+  gamma=2.0: lam1 hex [0x1.1c54b79e9c168p+1, 0x1.1c54b79eb8ddp+1] (approx 2.22133537), lam2 hex [0x1.40924bc1176b2p+2, 0x1.40924bc1194eap+2] (approx 5.00892919), lam3 hex [0x1.4ad62f2a5c374p+3, 0x1.4ad62f2a5dc2fp+3] (approx 10.33864554), lam4 hex [0x1.6933b968d8ebap+4, 0x1.6933b968e18fbp+4] (approx 22.57512799)
+  gamma=5.0: lam1 hex [0x1.473f8995441cep+1, 0x1.473f899547b5bp+1] (approx 2.55662651), lam2 hex [0x1.42c72b8a8958bp+3, 0x1.42c72b8a98748p+3] (approx 10.08681275), lam3 hex [0x1.63edfdc7547ecp+4, 0x1.63edfdc81a5bfp+4] (approx 22.24560335), lam4 hex [0x1.a3130837387d2p+4, 0x1.a31308384cff2p+4] (approx 26.19214651)
+Potential V(x) = |x|:
+  [E_steps>0 @ lam=15] W_hex [0x1.fffffffffcec3p-1, 0x1.00000000018ap+0] (approx [0.999999999999, 1.000000000001]), E_min_steps_lo_hex 0x1.fdab5b31adp-12 (approx 4.860586e-04)
+  D_1 hex [0x1.619f9275abp+1, 0x1.619f9275aep+1] (approx [2.7626822543, 2.7626822543]) | C hex [-0x1.9735e72aaf4c4p-2, -0x1.9735e729ce131p-2] (approx [-3.976666e-01, -3.976666e-01]) | (-1)^n C > 0: PASS
+  D_2 hex [0x1.4bcacf880d4p+3, 0x1.4bcacf880e8p+3] (approx [10.3685071618, 10.3685071618]) | C hex [0x1.ec0231cf6864fp-8, 0x1.ec0236deea989p-8] (approx [7.507455e-03, 7.507456e-03]) | (-1)^n C > 0: PASS
+  D_3 hex [0x1.6af63a34a4p+4, 0x1.6af63a34bp+4] (approx [22.6851141030, 22.6851141031]) | C hex [-0x1.6d63a2fec0112p-5, -0x1.6d634dd0203f9p-5] (approx [-4.460317e-02, -4.460302e-02]) | (-1)^n C > 0: PASS
+  D_4 hex [0x1.3fd47825ecp+5, 0x1.3fd4782608p+5] (approx [39.9787447894, 39.9787447902]) | C hex [0x1.eae78deed1b2cp-12, 0x1.0004fa434b50fp-11] (approx [4.681630e-04, 4.883183e-04]) | (-1)^n C > 0: PASS
+  gamma=0.0: lam1 hex [0x1.f77903a1d7a27p-2, 0x1.f77903a1f5bc6p-2] (approx 0.49167257), lam2 hex [0x1.957ece389078ap+1, 0x1.957ece3894463p+1] (approx 3.16793230), lam3 hex [0x1.4c09d60234015p+3, 0x1.4c09d602358b8p+3] (approx 10.37620068), lam4 hex [0x1.6baecf965f47ap+4, 0x1.6baecf967092cp+4] (approx 22.73017844)
+  gamma=2.0: lam1 hex [0x1.324e2c69ed602p+1, 0x1.324e2c69f1235p+1] (approx 2.39301067), lam2 hex [0x1.4ff0ed935e597p+2, 0x1.4ff0ed9360404p+2] (approx 5.24908008), lam3 hex [0x1.4c387f486871bp+3, 0x1.4c387f486b85fp+3] (approx 10.38189663), lam4 hex [0x1.6bd84c7598695p+4, 0x1.6bd84c75a10eep+4] (approx 22.74030729)
+  gamma=5.0: lam1 hex [0x1.5c85133ab789p+1, 0x1.5c85133abb4c4p+1] (approx 2.72281113), lam2 hex [0x1.4ba4ef59dc3fcp+3, 0x1.4ba4ef59e3dadp+3] (approx 10.36388366), lam3 hex [0x1.6694f1b07d0ep+4, 0x1.6694f1b0ae523p+4] (approx 22.41136331), lam4 hex [0x1.a40923f691f2fp+4, 0x1.a40923f8bb586p+4] (approx 26.25223157)
+Positive control: PASS (1 in [W(1)], E_steps>0, Dirichlet sign (-1)^n C>0, and interlacing brackets verified)
+Sabotage controls: S1=1 S2=3 S3=7 S4=10
+Sabotage suite: 4/4 single-target mutants rejected.

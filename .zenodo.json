@@ -1,0 +1,32 @@
+{
+  "title": "Strict Dirichlet Interlacing and Global Real Simplicity for 1D PT-Symmetric Robin Boxes with Even Convex Potentials",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-30",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/pt-robin-convex-global-reality",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "<p>For the 1D PT-symmetric Robin Schrodinger operator -u'' + V(x)u = lambda u on [-1, 1] with u'(+-1) = i gamma u(+-1) (gamma in R) and any continuous nonconstant even convex real potential V, we prove that every eigenvalue is strictly real and algebraically simple for all gamma in R, strictly interlacing the Dirichlet spectrum lambda_1(gamma) < D_1 < lambda_2(gamma) < D_2 < ..., and strictly increasing in gamma^2, including at resonant zero-Fourier-coefficient modes such as V(x) = |x| at even n. By contrast, any continuous nonconstant even concave perturbation V = eps W breaks PT symmetry immediately at gamma = pi/2 for sufficiently small eps > 0. Supporting artifacts include a standalone zero-sorry Lean 4.36.0 formalization with Challenge.lean audit, SymPy and 50-digit mpmath checks (3 potentials, 19 interior samples plus t=1, D1..D6 on |x|, and W=eps(1-x^2)), binary64 DOP853 sweeps (6 potentials for energy/lobe checks and 3 for interlacing under Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, SymPy 1.14.0, mpmath 1.3.0), and a zero-direct-libm directed-rounding C99 interval certifier.</p>",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "PT symmetry",
+    "Robin boundary conditions",
+    "convex potential",
+    "Dirichlet interlacing",
+    "Sturm-Liouville theory",
+    "Lean 4"
+  ],
+  "language": "eng"
+}
